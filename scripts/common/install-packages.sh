@@ -18,6 +18,7 @@ pacman_packages=(
     'efibootmgr'
     'solaar'
     'wl-clipboard'
+    'wtype'
     'discord'
     'kubectl'
     'hyprpaper'
@@ -58,6 +59,7 @@ aur_packages=(
     'google-chrome'
     'lazydocker'
     'flux-bin'
+    'hex-bin'
 )
 
 if ! command -v yay >/dev/null 2>&1; then
