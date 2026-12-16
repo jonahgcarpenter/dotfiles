@@ -20,3 +20,8 @@ end
 for workspace = 6, 10 do
     hl.workspace_rule({ workspace = tostring(workspace), monitor = "DP-1" })
 end
+
+-- Autostart Solaar hidden so MX Master 4 button diversions/rules are applied
+hl.on("hyprland.start", function()
+    hl.exec_cmd("solaar --window=hide")
+end)
