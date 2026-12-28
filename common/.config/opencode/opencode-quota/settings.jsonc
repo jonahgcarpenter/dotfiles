@@ -1,0 +1,76 @@
+{
+  "version": 6,
+  "sidebar": {
+    "show": true,
+    "sessionTokens": false,
+    "showPlan": false,
+    "resetCredits": "off",
+    "runsOut": false
+  },
+  "statusLine": {
+    "show": false
+  },
+  "toast": {
+    "show": false,
+    "sessionTokens": false
+  },
+  "words": {
+    "percent": "used",
+    "reset": "decimal",
+    "resetDecimals": 0,
+    "detail": "summary",
+    "rowNames": "full",
+    "sessionTokens": "current"
+  },
+  "layout": {
+    "bar": "blocks",
+    "barWidth": 30,
+    "evenUse": false,
+    "indent": 0,
+    "labelWidth": 7,
+    "providerGap": 0
+  },
+  "colors": {
+    "good": "muted",
+    "warning": "muted",
+    "low": "muted",
+    "empty": "muted",
+    "title": "text",
+    "provider": "text",
+    "label": "muted",
+    "percent": "muted",
+    "reset": "muted",
+    "value": "muted",
+    "arrows": "text",
+    "separator": "muted"
+  },
+  "providers": {
+    "off": [
+      "anthropic",
+      "copilot",
+      "openai",
+      "anthropic-api",
+      "openrouter",
+      "cursor",
+      "commandcode",
+      "alibaba-coding-plan",
+      "alibaba-token-plan",
+      "google-gemini-cli",
+      "google-agy",
+      "google-agy-acp",
+      "google-ai-plan",
+      "zai",
+      "zhipu",
+      "minimax-coding-plan",
+      "minimax-china-coding-plan",
+      "kimi-code-plan-global",
+      "kimi-code-plan-cn",
+      "deepseek",
+      "xai",
+      "xiaomi",
+      "opencode",
+      "ollama-cloud",
+      "custom"
+    ]
+  }
+}
